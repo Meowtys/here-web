@@ -17,13 +17,41 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: ChangelogRelease[] = [
   {
+    version: 'v2.1.3-beta',
+    buildNumber: 18,
+    date: 'Dec 3, 2026',
+    title: 'Time-In & Time-Out Face Captures, Offline Sync & iOS Compatibility',
+    summary:
+      'Added saved face capture previews for check-ins and check-outs inside Attendance details, offline queue syncing for captured face thumbnails, and native iOS and iPadOS face scanning compatibility.',
+    isLatest: true,
+    releaseUrl: 'https://github.com/Meowtys/here-releases/releases/tag/v2.1.3-beta',
+    checksumSha256: 'e7de810a7737b1f74a2be6f5b2a4915608ca7ee8dcc2f08afefa23da2a295174',
+    items: [
+      {
+        type: 'added',
+        text: 'Time-In & Time-Out Face Captures in Attendance Details: Facial recognition scans now save the captured face photo alongside the timestamp — open Attendance details and tap any photo to view a larger preview with timestamp, checker name, and match confidence.',
+      },
+      {
+        type: 'added',
+        text: 'Offline-Ready Face Captures: Captured check-in and check-out face thumbnails are saved locally with your offline queue and sync automatically once back online.',
+      },
+      {
+        type: 'improved',
+        text: 'iOS & iPadOS Face Scanning Compatibility: Added native camera support so live face detection and verification work cleanly on iOS and iPadOS alongside Android.',
+      },
+      {
+        type: 'improved',
+        text: 'Graceful Fallbacks: Manual check-ins and earlier records without a stored photo continue to display standard verification icons cleanly.',
+      },
+    ],
+  },
+  {
     version: 'v2.1.2-beta',
     buildNumber: 17,
     date: 'Nov 13, 2026',
     title: 'Group Ownership Transfer, Safer Handoff & Settings Polish',
     summary:
       'Added full group ownership transfer with a single-step Transfer & leave option, ownership handoff notifications, smoother group departure, and Settings polish for beta testers.',
-    isLatest: true,
     releaseUrl: 'https://github.com/Meowtys/here-releases/releases/tag/v2.1.2-beta',
     checksumSha256: '102f9efb970fde9e20ee58e917df19bc0b4f610fbd4ded0562a41367927c7d95',
     items: [

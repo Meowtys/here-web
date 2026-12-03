@@ -21,22 +21,22 @@ export const GITHUB_REPO_URL = 'https://github.com/Meowtys/here-releases';
 export const LATEST_RELEASE_URL = 'https://github.com/Meowtys/here-releases/releases/latest';
 
 export const FALLBACK_RELEASE: ReleaseMetadata = {
-  version: 'v2.1.2-beta',
-  name: 'Here! v2.1.2-beta (Build 17)',
-  buildNumber: 17,
+  version: 'v2.1.3-beta',
+  name: 'Here! v2.1.3-beta (Build 18)',
+  buildNumber: 18,
   packageName: 'com.meowtys.here',
   minAndroid: 'Android 7.0+ (API 24+)',
   downloadUrl:
-    'https://github.com/Meowtys/here-releases/releases/download/v2.1.2-beta/here-v2.1.2-beta.apk',
-  assetName: 'here-v2.1.2-beta.apk',
-  sizeBytes: 137843354,
+    'https://github.com/Meowtys/here-releases/releases/download/v2.1.3-beta/here-v2.1.3-beta.apk',
+  assetName: 'here-v2.1.3-beta.apk',
+  sizeBytes: 137859902,
   sizeFormatted: '131.5 MB',
-  publishedAt: '2026-11-13T20:19:12Z',
-  publishedDateFormatted: 'Nov 13, 2026',
+  publishedAt: '2026-12-03T22:33:24Z',
+  publishedDateFormatted: 'Dec 3, 2026',
   prerelease: true,
-  releaseUrl: 'https://github.com/Meowtys/here-releases/releases/tag/v2.1.2-beta',
+  releaseUrl: 'https://github.com/Meowtys/here-releases/releases/tag/v2.1.3-beta',
   latestReleaseUrl: 'https://github.com/Meowtys/here-releases/releases/latest',
-  checksumSha256: '102f9efb970fde9e20ee58e917df19bc0b4f610fbd4ded0562a41367927c7d95',
+  checksumSha256: 'e7de810a7737b1f74a2be6f5b2a4915608ca7ee8dcc2f08afefa23da2a295174',
 };
 
 export function formatBytesToMB(bytes: number): string {
